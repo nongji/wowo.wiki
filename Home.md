@@ -1,4 +1,4 @@
-## [用户中心接口](https://github.com/nongji/wowo/wiki/%E7%94%A8%E6%88%B7%E4%B8%AD%E5%BF%83%E6%8E%A5%E5%8F%A3)
+## 用户中心接口 [UserCenter](UserCenter)
 
 
 |URL|描述|
@@ -6,6 +6,9 @@
 |user/login|用户登录|
 |user/signup|用户注册|
 |user/xxx/detail|获取某用户详情, xxx为用户number|
+
+
+## 农机管理[MachineManagement](MachineManagement)
 
 
 ## 通用数据格式定义
