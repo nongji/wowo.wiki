@@ -8,7 +8,7 @@
 |user/xxx/detail|获取某用户详情, xxx为用户number|
 
 
-## 农机管理[MachineManagement](MachineManagement)
+## 农机管理 [MachineManagement](MachineManagement)
 
 
 ## 通用数据格式定义
@@ -44,3 +44,4 @@
 | 40002 | 没有权限 |
 | 40003 | 资源不存在或已被移除 |
 | 50001| 服务器内部错误 |
+
