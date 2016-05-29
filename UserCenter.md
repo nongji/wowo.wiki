@@ -58,4 +58,14 @@
 3. Cookie中携带AuthToken , Cookie Name为`AUTH_TOKEN`
 
 
+#### 补充农机主详细信息
 
+##### Requet
+
+```
+```
+
+##### Response
+
+```
+```
